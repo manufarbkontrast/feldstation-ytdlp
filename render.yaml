@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: feldstation-ytdlp
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: YT_DLP_SECRET
+        generateValue: true
